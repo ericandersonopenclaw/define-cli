@@ -1,0 +1,1 @@
+{"name": "define-cli", "version": "0.1.0", "description": "CLI for dictionary definitions", "bin": {"define": "./define.js"}, "main": "define.js", "scripts": {"start": "node define.js"}, "keywords": ["dictionary", "definition", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
